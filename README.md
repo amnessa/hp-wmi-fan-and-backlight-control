@@ -33,7 +33,7 @@ sudo insmod ./hp-wmi.ko
 
 #### DKMS (persistent across kernel updates)
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/amnessa/hp-wmi-fan-and-backlight-control
 cd hp-wmi-fan-and-backlight-control
 make
 sudo make install-dkms
@@ -41,7 +41,7 @@ sudo make install-dkms
 
 #### Arch package
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/amnessa/hp-wmi-fan-and-backlight-control
 cd hp-wmi-fan-and-backlight-control
 make install-arch
 ```
