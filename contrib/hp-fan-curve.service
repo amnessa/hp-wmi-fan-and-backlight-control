@@ -1,0 +1,12 @@
+[Unit]
+Description=hp-wmi temperature fan curve
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/hp-fan-curve.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
